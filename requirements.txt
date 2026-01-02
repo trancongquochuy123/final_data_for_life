@@ -1,0 +1,16 @@
+# Core
+numpy
+pillow
+matplotlib
+opencv-python
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+
+# Explainable AI
+grad-cam
+
+# Web App
+streamlit
